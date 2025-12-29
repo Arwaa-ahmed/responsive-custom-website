@@ -1,0 +1,258 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+ font-family: "Poppins", sans-serif;
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+.links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.links a{
+  text-decoration: none;
+  color: aliceblue;
+  padding: 10px;
+}
+header a,footer a{
+    display: inline-block;
+}
+.links h2 a{
+    margin-left: 15px;
+}
+header li{
+    list-style: none;
+}
+header ul li a{
+    margin-right: 20px;
+}
+header ul{
+    display: flex;
+}
+header {
+    background-color: #333;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+.main{
+    height: 100vh;
+    position: relative;
+    background-image: url("./images/camping-2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.main .home  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    height: 85%;
+    color: aliceblue;
+    text-align: center;
+    position: relative;
+
+}
+.main::before{
+    content: " ";
+    background-color: rgba(0, 0, 0, .2);
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+.home  a{
+    background-color: aliceblue;
+    z-index: 3;
+    display: inline-block;
+    padding: 20px;
+    margin-top: 25px;
+    text-decoration: none;
+    color: #000000;
+    border-radius: 20px;
+    border: 2px solid aliceblue;
+    transition: 1s ease;
+}
+.main .home .text{
+    z-index: 3;
+    margin-bottom: 10px;
+}
+.main .home .text h1{
+    font-weight: 700;
+    font-size: 60px;
+}
+.home  a:hover{
+    background: rgba(255, 255, 255, .3);
+}
+.service,.portfolio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #d5d3d3;
+}
+/* .about h2, p{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+} */
+/* .contact h2,.pra{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+} */
+.about,.contact{
+   background-color: #d5d3d3;
+}
+.cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin-top: 40px;
+}
+.cards .card{
+    background-color: #fff;
+    text-align: center;
+    text-wrap: wrap;
+     margin-right: 20px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.04);
+
+}
+.service .cards .card img{
+    width: 120px;
+    height: 140px;
+    border-radius: 100%;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.cards .card {
+    max-width: 22em;
+}
+.cards .card p{
+    font-size: .9em;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+.portfolio .cards .card img{
+    width: 100%;
+    object-fit: cover;
+    
+}
+.about .story h3,.story2 h3,.storyy h3{
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 15px;
+}
+.about .story,.storyy,.story2{
+    margin-left: 20px;
+}
+.contact .roww{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 60px 0 90px;
+    max-width: 1200px;
+
+}
+.contact,.about .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+}
+.contact .roww .col2 input{
+    width: 100%;
+  border: 1px solid #bfbfbf;
+      padding: 10px;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+.contact .roww .col2 textarea{
+    height: 140px;
+    width: 100%;
+  border: 1px solid #bfbfbf;
+      margin-top: 10px;
+    padding: 10px;
+
+
+}
+.contact .roww .col1{
+      color: #7a7a7a;
+}
+.contact .roww .col1 p{
+    margin-bottom: 10px;
+}
+.contact .roww button{
+    padding: 10px;
+    background-color: #000000;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.footer{
+    background-color: #000000;
+    color: #fff;
+    padding: 15px;
+    font-size: .8em;
+}
+#menu-toggler,#hamburger-btn{
+    display: none;
+}
+@media screen and (max-width:860px) {
+    header .links ul{
+    position: fixed;
+    display: block;
+    top: 55px;
+    height: 100%;
+    background-color: #333;
+    width: 250px;
+    left: 0;
+    padding-left: 15px;
+    padding-top: 20px;
+    left: -100%;
+    transition:all .4s ease;
+}
+header .links ul li{
+    font-size: 15px;
+}
+header .links #hamburger-btn{
+    display: block;
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+}
+#menu-toggler{
+    display: none;
+}
+ #menu-toggler:checked ~ ul{
+    left: 0;
+}
+.cards{
+    flex-wrap: wrap;
+    justify-content: center;
+} 
+.cards .card{
+    width: 45%;
+    text-wrap: wrap;
+}
+.contact .roww{
+    flex-direction: column;
+}
+}
+@media (max-width:560px){
+    .cards .card{
+        width: 100%;
+    }
+}
